@@ -1,0 +1,401 @@
+invoiceId,InvoiceDate,customerId,FirstName,LastName,Country,Total
+98,"2010-03-11 00:00:00",1,Luís,Gonçalves,Brazil,3.98
+121,"2010-06-13 00:00:00",1,Luís,Gonçalves,Brazil,3.96
+143,"2010-09-15 00:00:00",1,Luís,Gonçalves,Brazil,5.94
+195,"2011-05-06 00:00:00",1,Luís,Gonçalves,Brazil,0.99
+316,"2012-10-27 00:00:00",1,Luís,Gonçalves,Brazil,1.98
+327,"2012-12-07 00:00:00",1,Luís,Gonçalves,Brazil,13.86
+382,"2013-08-07 00:00:00",1,Luís,Gonçalves,Brazil,8.91
+1,"2009-01-01 00:00:00",2,Leonie,Köhler,Germany,1.98
+12,"2009-02-11 00:00:00",2,Leonie,Köhler,Germany,13.86
+67,"2009-10-12 00:00:00",2,Leonie,Köhler,Germany,8.91
+196,"2011-05-19 00:00:00",2,Leonie,Köhler,Germany,1.98
+219,"2011-08-21 00:00:00",2,Leonie,Köhler,Germany,3.96
+241,"2011-11-23 00:00:00",2,Leonie,Köhler,Germany,5.94
+293,"2012-07-13 00:00:00",2,Leonie,Köhler,Germany,0.99
+99,"2010-03-11 00:00:00",3,François,Tremblay,Canada,3.98
+110,"2010-04-21 00:00:00",3,François,Tremblay,Canada,13.86
+165,"2010-12-20 00:00:00",3,François,Tremblay,Canada,8.91
+294,"2012-07-26 00:00:00",3,François,Tremblay,Canada,1.98
+317,"2012-10-28 00:00:00",3,François,Tremblay,Canada,3.96
+339,"2013-01-30 00:00:00",3,François,Tremblay,Canada,5.94
+391,"2013-09-20 00:00:00",3,François,Tremblay,Canada,0.99
+2,"2009-01-02 00:00:00",4,Bjørn,Hansen,Norway,3.96
+24,"2009-04-06 00:00:00",4,Bjørn,Hansen,Norway,5.94
+76,"2009-11-25 00:00:00",4,Bjørn,Hansen,Norway,0.99
+197,"2011-05-19 00:00:00",4,Bjørn,Hansen,Norway,1.98
+208,"2011-06-29 00:00:00",4,Bjørn,Hansen,Norway,15.86
+263,"2012-02-27 00:00:00",4,Bjørn,Hansen,Norway,8.91
+392,"2013-10-03 00:00:00",4,Bjørn,Hansen,Norway,1.98
+77,"2009-12-08 00:00:00",5,František,Wichterlová,"Czech Republic",1.98
+100,"2010-03-12 00:00:00",5,František,Wichterlová,"Czech Republic",3.96
+122,"2010-06-14 00:00:00",5,František,Wichterlová,"Czech Republic",5.94
+174,"2011-02-02 00:00:00",5,František,Wichterlová,"Czech Republic",0.99
+295,"2012-07-26 00:00:00",5,František,Wichterlová,"Czech Republic",1.98
+306,"2012-09-05 00:00:00",5,František,Wichterlová,"Czech Republic",16.86
+361,"2013-05-06 00:00:00",5,František,Wichterlová,"Czech Republic",8.91
+46,"2009-07-11 00:00:00",6,Helena,Holý,"Czech Republic",8.91
+175,"2011-02-15 00:00:00",6,Helena,Holý,"Czech Republic",1.98
+198,"2011-05-20 00:00:00",6,Helena,Holý,"Czech Republic",3.96
+220,"2011-08-22 00:00:00",6,Helena,Holý,"Czech Republic",5.94
+272,"2012-04-11 00:00:00",6,Helena,Holý,"Czech Republic",0.99
+393,"2013-10-03 00:00:00",6,Helena,Holý,"Czech Republic",1.98
+404,"2013-11-13 00:00:00",6,Helena,Holý,"Czech Republic",25.86
+78,"2009-12-08 00:00:00",7,Astrid,Gruber,Austria,1.98
+89,"2010-01-18 00:00:00",7,Astrid,Gruber,Austria,18.86
+144,"2010-09-18 00:00:00",7,Astrid,Gruber,Austria,8.91
+273,"2012-04-24 00:00:00",7,Astrid,Gruber,Austria,1.98
+296,"2012-07-27 00:00:00",7,Astrid,Gruber,Austria,3.96
+318,"2012-10-29 00:00:00",7,Astrid,Gruber,Austria,5.94
+370,"2013-06-19 00:00:00",7,Astrid,Gruber,Austria,0.99
+3,"2009-01-03 00:00:00",8,Daan,Peeters,Belgium,5.94
+55,"2009-08-24 00:00:00",8,Daan,Peeters,Belgium,0.99
+176,"2011-02-15 00:00:00",8,Daan,Peeters,Belgium,1.98
+187,"2011-03-28 00:00:00",8,Daan,Peeters,Belgium,13.86
+242,"2011-11-26 00:00:00",8,Daan,Peeters,Belgium,8.91
+371,"2013-07-02 00:00:00",8,Daan,Peeters,Belgium,1.98
+394,"2013-10-04 00:00:00",8,Daan,Peeters,Belgium,3.96
+56,"2009-09-06 00:00:00",9,Kara,Nielsen,Denmark,1.98
+79,"2009-12-09 00:00:00",9,Kara,Nielsen,Denmark,3.96
+101,"2010-03-13 00:00:00",9,Kara,Nielsen,Denmark,5.94
+153,"2010-11-01 00:00:00",9,Kara,Nielsen,Denmark,0.99
+274,"2012-04-24 00:00:00",9,Kara,Nielsen,Denmark,1.98
+285,"2012-06-04 00:00:00",9,Kara,Nielsen,Denmark,13.86
+340,"2013-02-02 00:00:00",9,Kara,Nielsen,Denmark,8.91
+25,"2009-04-09 00:00:00",10,Eduardo,Martins,Brazil,8.91
+154,"2010-11-14 00:00:00",10,Eduardo,Martins,Brazil,1.98
+177,"2011-02-16 00:00:00",10,Eduardo,Martins,Brazil,3.96
+199,"2011-05-21 00:00:00",10,Eduardo,Martins,Brazil,5.94
+251,"2012-01-09 00:00:00",10,Eduardo,Martins,Brazil,0.99
+372,"2013-07-02 00:00:00",10,Eduardo,Martins,Brazil,1.98
+383,"2013-08-12 00:00:00",10,Eduardo,Martins,Brazil,13.86
+57,"2009-09-06 00:00:00",11,Alexandre,Rocha,Brazil,1.98
+68,"2009-10-17 00:00:00",11,Alexandre,Rocha,Brazil,13.86
+123,"2010-06-17 00:00:00",11,Alexandre,Rocha,Brazil,8.91
+252,"2012-01-22 00:00:00",11,Alexandre,Rocha,Brazil,1.98
+275,"2012-04-25 00:00:00",11,Alexandre,Rocha,Brazil,3.96
+297,"2012-07-28 00:00:00",11,Alexandre,Rocha,Brazil,5.94
+349,"2013-03-18 00:00:00",11,Alexandre,Rocha,Brazil,0.99
+34,"2009-05-23 00:00:00",12,Roberto,Almeida,Brazil,0.99
+155,"2010-11-14 00:00:00",12,Roberto,Almeida,Brazil,1.98
+166,"2010-12-25 00:00:00",12,Roberto,Almeida,Brazil,13.86
+221,"2011-08-25 00:00:00",12,Roberto,Almeida,Brazil,8.91
+350,"2013-03-31 00:00:00",12,Roberto,Almeida,Brazil,1.98
+373,"2013-07-03 00:00:00",12,Roberto,Almeida,Brazil,3.96
+395,"2013-10-05 00:00:00",12,Roberto,Almeida,Brazil,5.94
+35,"2009-06-05 00:00:00",13,Fernanda,Ramos,Brazil,1.98
+58,"2009-09-07 00:00:00",13,Fernanda,Ramos,Brazil,3.96
+80,"2009-12-10 00:00:00",13,Fernanda,Ramos,Brazil,5.94
+132,"2010-07-31 00:00:00",13,Fernanda,Ramos,Brazil,0.99
+253,"2012-01-22 00:00:00",13,Fernanda,Ramos,Brazil,1.98
+264,"2012-03-03 00:00:00",13,Fernanda,Ramos,Brazil,13.86
+319,"2012-11-01 00:00:00",13,Fernanda,Ramos,Brazil,8.91
+4,"2009-01-06 00:00:00",14,Mark,Philips,Canada,8.91
+133,"2010-08-13 00:00:00",14,Mark,Philips,Canada,1.98
+156,"2010-11-15 00:00:00",14,Mark,Philips,Canada,3.96
+178,"2011-02-17 00:00:00",14,Mark,Philips,Canada,5.94
+230,"2011-10-08 00:00:00",14,Mark,Philips,Canada,0.99
+351,"2013-03-31 00:00:00",14,Mark,Philips,Canada,1.98
+362,"2013-05-11 00:00:00",14,Mark,Philips,Canada,13.86
+36,"2009-06-05 00:00:00",15,Jennifer,Peterson,Canada,1.98
+47,"2009-07-16 00:00:00",15,Jennifer,Peterson,Canada,13.86
+102,"2010-03-16 00:00:00",15,Jennifer,Peterson,Canada,9.91
+231,"2011-10-21 00:00:00",15,Jennifer,Peterson,Canada,1.98
+254,"2012-01-23 00:00:00",15,Jennifer,Peterson,Canada,3.96
+276,"2012-04-26 00:00:00",15,Jennifer,Peterson,Canada,5.94
+328,"2012-12-15 00:00:00",15,Jennifer,Peterson,Canada,0.99
+13,"2009-02-19 00:00:00",16,Frank,Harris,USA,0.99
+134,"2010-08-13 00:00:00",16,Frank,Harris,USA,1.98
+145,"2010-09-23 00:00:00",16,Frank,Harris,USA,13.86
+200,"2011-05-24 00:00:00",16,Frank,Harris,USA,8.91
+329,"2012-12-28 00:00:00",16,Frank,Harris,USA,1.98
+352,"2013-04-01 00:00:00",16,Frank,Harris,USA,3.96
+374,"2013-07-04 00:00:00",16,Frank,Harris,USA,5.94
+14,"2009-03-04 00:00:00",17,Jack,Smith,USA,1.98
+37,"2009-06-06 00:00:00",17,Jack,Smith,USA,3.96
+59,"2009-09-08 00:00:00",17,Jack,Smith,USA,5.94
+111,"2010-04-29 00:00:00",17,Jack,Smith,USA,0.99
+232,"2011-10-21 00:00:00",17,Jack,Smith,USA,1.98
+243,"2011-12-01 00:00:00",17,Jack,Smith,USA,13.86
+298,"2012-07-31 00:00:00",17,Jack,Smith,USA,10.91
+112,"2010-05-12 00:00:00",18,Michelle,Brooks,USA,1.98
+135,"2010-08-14 00:00:00",18,Michelle,Brooks,USA,3.96
+157,"2010-11-16 00:00:00",18,Michelle,Brooks,USA,5.94
+209,"2011-07-07 00:00:00",18,Michelle,Brooks,USA,0.99
+330,"2012-12-28 00:00:00",18,Michelle,Brooks,USA,1.98
+341,"2013-02-07 00:00:00",18,Michelle,Brooks,USA,13.86
+396,"2013-10-08 00:00:00",18,Michelle,Brooks,USA,8.91
+15,"2009-03-04 00:00:00",19,Tim,Goyer,USA,1.98
+26,"2009-04-14 00:00:00",19,Tim,Goyer,USA,13.86
+81,"2009-12-13 00:00:00",19,Tim,Goyer,USA,8.91
+210,"2011-07-20 00:00:00",19,Tim,Goyer,USA,1.98
+233,"2011-10-22 00:00:00",19,Tim,Goyer,USA,3.96
+255,"2012-01-24 00:00:00",19,Tim,Goyer,USA,5.94
+307,"2012-09-13 00:00:00",19,Tim,Goyer,USA,1.99
+113,"2010-05-12 00:00:00",20,Dan,Miller,USA,1.98
+124,"2010-06-22 00:00:00",20,Dan,Miller,USA,13.86
+179,"2011-02-20 00:00:00",20,Dan,Miller,USA,8.91
+308,"2012-09-26 00:00:00",20,Dan,Miller,USA,3.98
+331,"2012-12-29 00:00:00",20,Dan,Miller,USA,3.96
+353,"2013-04-02 00:00:00",20,Dan,Miller,USA,5.94
+405,"2013-11-21 00:00:00",20,Dan,Miller,USA,0.99
+16,"2009-03-05 00:00:00",21,Kathy,Chase,USA,3.96
+38,"2009-06-07 00:00:00",21,Kathy,Chase,USA,5.94
+90,"2010-01-26 00:00:00",21,Kathy,Chase,USA,0.99
+211,"2011-07-20 00:00:00",21,Kathy,Chase,USA,1.98
+222,"2011-08-30 00:00:00",21,Kathy,Chase,USA,13.86
+277,"2012-04-29 00:00:00",21,Kathy,Chase,USA,8.91
+406,"2013-12-04 00:00:00",21,Kathy,Chase,USA,1.98
+91,"2010-02-08 00:00:00",22,Heather,Leacock,USA,1.98
+114,"2010-05-13 00:00:00",22,Heather,Leacock,USA,3.96
+136,"2010-08-15 00:00:00",22,Heather,Leacock,USA,5.94
+188,"2011-04-05 00:00:00",22,Heather,Leacock,USA,0.99
+309,"2012-09-26 00:00:00",22,Heather,Leacock,USA,3.98
+320,"2012-11-06 00:00:00",22,Heather,Leacock,USA,13.86
+375,"2013-07-07 00:00:00",22,Heather,Leacock,USA,8.91
+5,"2009-01-11 00:00:00",23,John,Gordon,USA,13.86
+60,"2009-09-11 00:00:00",23,John,Gordon,USA,8.91
+189,"2011-04-18 00:00:00",23,John,Gordon,USA,1.98
+212,"2011-07-21 00:00:00",23,John,Gordon,USA,3.96
+234,"2011-10-23 00:00:00",23,John,Gordon,USA,5.94
+286,"2012-06-12 00:00:00",23,John,Gordon,USA,0.99
+407,"2013-12-04 00:00:00",23,John,Gordon,USA,1.98
+92,"2010-02-08 00:00:00",24,Frank,Ralston,USA,1.98
+103,"2010-03-21 00:00:00",24,Frank,Ralston,USA,15.86
+158,"2010-11-19 00:00:00",24,Frank,Ralston,USA,8.91
+287,"2012-06-25 00:00:00",24,Frank,Ralston,USA,1.98
+310,"2012-09-27 00:00:00",24,Frank,Ralston,USA,7.96
+332,"2012-12-30 00:00:00",24,Frank,Ralston,USA,5.94
+384,"2013-08-20 00:00:00",24,Frank,Ralston,USA,0.99
+17,"2009-03-06 00:00:00",25,Victor,Stevens,USA,5.94
+69,"2009-10-25 00:00:00",25,Victor,Stevens,USA,0.99
+190,"2011-04-18 00:00:00",25,Victor,Stevens,USA,1.98
+201,"2011-05-29 00:00:00",25,Victor,Stevens,USA,18.86
+256,"2012-01-27 00:00:00",25,Victor,Stevens,USA,8.91
+385,"2013-09-02 00:00:00",25,Victor,Stevens,USA,1.98
+408,"2013-12-05 00:00:00",25,Victor,Stevens,USA,3.96
+70,"2009-11-07 00:00:00",26,Richard,Cunningham,USA,1.98
+93,"2010-02-09 00:00:00",26,Richard,Cunningham,USA,3.96
+115,"2010-05-14 00:00:00",26,Richard,Cunningham,USA,5.94
+167,"2011-01-02 00:00:00",26,Richard,Cunningham,USA,0.99
+288,"2012-06-25 00:00:00",26,Richard,Cunningham,USA,1.98
+299,"2012-08-05 00:00:00",26,Richard,Cunningham,USA,23.86
+354,"2013-04-05 00:00:00",26,Richard,Cunningham,USA,8.91
+39,"2009-06-10 00:00:00",27,Patrick,Gray,USA,8.91
+168,"2011-01-15 00:00:00",27,Patrick,Gray,USA,1.98
+191,"2011-04-19 00:00:00",27,Patrick,Gray,USA,3.96
+213,"2011-07-22 00:00:00",27,Patrick,Gray,USA,5.94
+265,"2012-03-11 00:00:00",27,Patrick,Gray,USA,0.99
+386,"2013-09-02 00:00:00",27,Patrick,Gray,USA,1.98
+397,"2013-10-13 00:00:00",27,Patrick,Gray,USA,13.86
+71,"2009-11-07 00:00:00",28,Julia,Barnett,USA,1.98
+82,"2009-12-18 00:00:00",28,Julia,Barnett,USA,13.86
+137,"2010-08-18 00:00:00",28,Julia,Barnett,USA,8.91
+266,"2012-03-24 00:00:00",28,Julia,Barnett,USA,1.98
+289,"2012-06-26 00:00:00",28,Julia,Barnett,USA,3.96
+311,"2012-09-28 00:00:00",28,Julia,Barnett,USA,11.94
+363,"2013-05-19 00:00:00",28,Julia,Barnett,USA,0.99
+48,"2009-07-24 00:00:00",29,Robert,Brown,Canada,0.99
+169,"2011-01-15 00:00:00",29,Robert,Brown,Canada,1.98
+180,"2011-02-25 00:00:00",29,Robert,Brown,Canada,13.86
+235,"2011-10-26 00:00:00",29,Robert,Brown,Canada,8.91
+364,"2013-06-01 00:00:00",29,Robert,Brown,Canada,1.98
+387,"2013-09-03 00:00:00",29,Robert,Brown,Canada,3.96
+409,"2013-12-06 00:00:00",29,Robert,Brown,Canada,5.94
+49,"2009-08-06 00:00:00",30,Edward,Francis,Canada,1.98
+72,"2009-11-08 00:00:00",30,Edward,Francis,Canada,3.96
+94,"2010-02-10 00:00:00",30,Edward,Francis,Canada,5.94
+146,"2010-10-01 00:00:00",30,Edward,Francis,Canada,0.99
+267,"2012-03-24 00:00:00",30,Edward,Francis,Canada,1.98
+278,"2012-05-04 00:00:00",30,Edward,Francis,Canada,13.86
+333,"2013-01-02 00:00:00",30,Edward,Francis,Canada,8.91
+18,"2009-03-09 00:00:00",31,Martha,Silk,Canada,8.91
+147,"2010-10-14 00:00:00",31,Martha,Silk,Canada,1.98
+170,"2011-01-16 00:00:00",31,Martha,Silk,Canada,3.96
+192,"2011-04-20 00:00:00",31,Martha,Silk,Canada,5.94
+244,"2011-12-09 00:00:00",31,Martha,Silk,Canada,0.99
+365,"2013-06-01 00:00:00",31,Martha,Silk,Canada,1.98
+376,"2013-07-12 00:00:00",31,Martha,Silk,Canada,13.86
+50,"2009-08-06 00:00:00",32,Aaron,Mitchell,Canada,1.98
+61,"2009-09-16 00:00:00",32,Aaron,Mitchell,Canada,13.86
+116,"2010-05-17 00:00:00",32,Aaron,Mitchell,Canada,8.91
+245,"2011-12-22 00:00:00",32,Aaron,Mitchell,Canada,1.98
+268,"2012-03-25 00:00:00",32,Aaron,Mitchell,Canada,3.96
+290,"2012-06-27 00:00:00",32,Aaron,Mitchell,Canada,5.94
+342,"2013-02-15 00:00:00",32,Aaron,Mitchell,Canada,0.99
+27,"2009-04-22 00:00:00",33,Ellie,Sullivan,Canada,0.99
+148,"2010-10-14 00:00:00",33,Ellie,Sullivan,Canada,1.98
+159,"2010-11-24 00:00:00",33,Ellie,Sullivan,Canada,13.86
+214,"2011-07-25 00:00:00",33,Ellie,Sullivan,Canada,8.91
+343,"2013-02-28 00:00:00",33,Ellie,Sullivan,Canada,1.98
+366,"2013-06-02 00:00:00",33,Ellie,Sullivan,Canada,3.96
+388,"2013-09-04 00:00:00",33,Ellie,Sullivan,Canada,5.94
+28,"2009-05-05 00:00:00",34,João,Fernandes,Portugal,1.98
+51,"2009-08-07 00:00:00",34,João,Fernandes,Portugal,3.96
+73,"2009-11-09 00:00:00",34,João,Fernandes,Portugal,5.94
+125,"2010-06-30 00:00:00",34,João,Fernandes,Portugal,0.99
+246,"2011-12-22 00:00:00",34,João,Fernandes,Portugal,1.98
+257,"2012-02-01 00:00:00",34,João,Fernandes,Portugal,13.86
+312,"2012-10-01 00:00:00",34,João,Fernandes,Portugal,10.91
+126,"2010-07-13 00:00:00",35,Madalena,Sampaio,Portugal,1.98
+149,"2010-10-15 00:00:00",35,Madalena,Sampaio,Portugal,3.96
+171,"2011-01-17 00:00:00",35,Madalena,Sampaio,Portugal,5.94
+223,"2011-09-07 00:00:00",35,Madalena,Sampaio,Portugal,0.99
+344,"2013-02-28 00:00:00",35,Madalena,Sampaio,Portugal,1.98
+355,"2013-04-10 00:00:00",35,Madalena,Sampaio,Portugal,13.86
+410,"2013-12-09 00:00:00",35,Madalena,Sampaio,Portugal,8.91
+29,"2009-05-05 00:00:00",36,Hannah,Schneider,Germany,1.98
+40,"2009-06-15 00:00:00",36,Hannah,Schneider,Germany,13.86
+95,"2010-02-13 00:00:00",36,Hannah,Schneider,Germany,8.91
+224,"2011-09-20 00:00:00",36,Hannah,Schneider,Germany,1.98
+247,"2011-12-23 00:00:00",36,Hannah,Schneider,Germany,3.96
+269,"2012-03-26 00:00:00",36,Hannah,Schneider,Germany,5.94
+321,"2012-11-14 00:00:00",36,Hannah,Schneider,Germany,0.99
+6,"2009-01-19 00:00:00",37,Fynn,Zimmermann,Germany,0.99
+127,"2010-07-13 00:00:00",37,Fynn,Zimmermann,Germany,1.98
+138,"2010-08-23 00:00:00",37,Fynn,Zimmermann,Germany,13.86
+193,"2011-04-23 00:00:00",37,Fynn,Zimmermann,Germany,14.91
+322,"2012-11-27 00:00:00",37,Fynn,Zimmermann,Germany,1.98
+345,"2013-03-01 00:00:00",37,Fynn,Zimmermann,Germany,3.96
+367,"2013-06-03 00:00:00",37,Fynn,Zimmermann,Germany,5.94
+7,"2009-02-01 00:00:00",38,Niklas,Schröder,Germany,1.98
+30,"2009-05-06 00:00:00",38,Niklas,Schröder,Germany,3.96
+52,"2009-08-08 00:00:00",38,Niklas,Schröder,Germany,5.94
+104,"2010-03-29 00:00:00",38,Niklas,Schröder,Germany,0.99
+225,"2011-09-20 00:00:00",38,Niklas,Schröder,Germany,1.98
+236,"2011-10-31 00:00:00",38,Niklas,Schröder,Germany,13.86
+291,"2012-06-30 00:00:00",38,Niklas,Schröder,Germany,8.91
+105,"2010-04-11 00:00:00",39,Camille,Bernard,France,1.98
+128,"2010-07-14 00:00:00",39,Camille,Bernard,France,3.96
+150,"2010-10-16 00:00:00",39,Camille,Bernard,France,5.94
+202,"2011-06-06 00:00:00",39,Camille,Bernard,France,1.99
+323,"2012-11-27 00:00:00",39,Camille,Bernard,France,1.98
+334,"2013-01-07 00:00:00",39,Camille,Bernard,France,13.86
+389,"2013-09-07 00:00:00",39,Camille,Bernard,France,8.91
+8,"2009-02-01 00:00:00",40,Dominique,Lefebvre,France,1.98
+19,"2009-03-14 00:00:00",40,Dominique,Lefebvre,France,13.86
+74,"2009-11-12 00:00:00",40,Dominique,Lefebvre,France,8.91
+203,"2011-06-19 00:00:00",40,Dominique,Lefebvre,France,2.98
+226,"2011-09-21 00:00:00",40,Dominique,Lefebvre,France,3.96
+248,"2011-12-24 00:00:00",40,Dominique,Lefebvre,France,5.94
+300,"2012-08-13 00:00:00",40,Dominique,Lefebvre,France,0.99
+106,"2010-04-11 00:00:00",41,Marc,Dubois,France,1.98
+117,"2010-05-22 00:00:00",41,Marc,Dubois,France,13.86
+172,"2011-01-20 00:00:00",41,Marc,Dubois,France,8.91
+301,"2012-08-26 00:00:00",41,Marc,Dubois,France,1.98
+324,"2012-11-28 00:00:00",41,Marc,Dubois,France,3.96
+346,"2013-03-02 00:00:00",41,Marc,Dubois,France,5.94
+398,"2013-10-21 00:00:00",41,Marc,Dubois,France,0.99
+9,"2009-02-02 00:00:00",42,Wyatt,Girard,France,3.96
+31,"2009-05-07 00:00:00",42,Wyatt,Girard,France,5.94
+83,"2009-12-26 00:00:00",42,Wyatt,Girard,France,0.99
+204,"2011-06-19 00:00:00",42,Wyatt,Girard,France,3.98
+215,"2011-07-30 00:00:00",42,Wyatt,Girard,France,13.86
+270,"2012-03-29 00:00:00",42,Wyatt,Girard,France,8.91
+399,"2013-11-03 00:00:00",42,Wyatt,Girard,France,1.98
+84,"2010-01-08 00:00:00",43,Isabelle,Mercier,France,1.98
+107,"2010-04-12 00:00:00",43,Isabelle,Mercier,France,3.96
+129,"2010-07-15 00:00:00",43,Isabelle,Mercier,France,5.94
+181,"2011-03-05 00:00:00",43,Isabelle,Mercier,France,0.99
+302,"2012-08-26 00:00:00",43,Isabelle,Mercier,France,1.98
+313,"2012-10-06 00:00:00",43,Isabelle,Mercier,France,16.86
+368,"2013-06-06 00:00:00",43,Isabelle,Mercier,France,8.91
+53,"2009-08-11 00:00:00",44,Terhi,Hämäläinen,Finland,8.91
+182,"2011-03-18 00:00:00",44,Terhi,Hämäläinen,Finland,1.98
+205,"2011-06-20 00:00:00",44,Terhi,Hämäläinen,Finland,7.96
+227,"2011-09-22 00:00:00",44,Terhi,Hämäläinen,Finland,5.94
+279,"2012-05-12 00:00:00",44,Terhi,Hämäläinen,Finland,0.99
+400,"2013-11-03 00:00:00",44,Terhi,Hämäläinen,Finland,1.98
+411,"2013-12-14 00:00:00",44,Terhi,Hämäläinen,Finland,13.86
+85,"2010-01-08 00:00:00",45,Ladislav,Kovács,Hungary,1.98
+96,"2010-02-18 00:00:00",45,Ladislav,Kovács,Hungary,21.86
+151,"2010-10-19 00:00:00",45,Ladislav,Kovács,Hungary,8.91
+280,"2012-05-25 00:00:00",45,Ladislav,Kovács,Hungary,1.98
+303,"2012-08-27 00:00:00",45,Ladislav,Kovács,Hungary,3.96
+325,"2012-11-29 00:00:00",45,Ladislav,Kovács,Hungary,5.94
+377,"2013-07-20 00:00:00",45,Ladislav,Kovács,Hungary,0.99
+10,"2009-02-03 00:00:00",46,Hugh,O'Reilly,Ireland,5.94
+62,"2009-09-24 00:00:00",46,Hugh,O'Reilly,Ireland,0.99
+183,"2011-03-18 00:00:00",46,Hugh,O'Reilly,Ireland,1.98
+194,"2011-04-28 00:00:00",46,Hugh,O'Reilly,Ireland,21.86
+249,"2011-12-27 00:00:00",46,Hugh,O'Reilly,Ireland,8.91
+378,"2013-08-02 00:00:00",46,Hugh,O'Reilly,Ireland,1.98
+401,"2013-11-04 00:00:00",46,Hugh,O'Reilly,Ireland,3.96
+63,"2009-10-07 00:00:00",47,Lucas,Mancini,Italy,1.98
+86,"2010-01-09 00:00:00",47,Lucas,Mancini,Italy,3.96
+108,"2010-04-13 00:00:00",47,Lucas,Mancini,Italy,5.94
+160,"2010-12-02 00:00:00",47,Lucas,Mancini,Italy,0.99
+281,"2012-05-25 00:00:00",47,Lucas,Mancini,Italy,1.98
+292,"2012-07-05 00:00:00",47,Lucas,Mancini,Italy,13.86
+347,"2013-03-05 00:00:00",47,Lucas,Mancini,Italy,8.91
+32,"2009-05-10 00:00:00",48,Johannes,"Van der Berg",Netherlands,8.91
+161,"2010-12-15 00:00:00",48,Johannes,"Van der Berg",Netherlands,1.98
+184,"2011-03-19 00:00:00",48,Johannes,"Van der Berg",Netherlands,3.96
+206,"2011-06-21 00:00:00",48,Johannes,"Van der Berg",Netherlands,8.94
+258,"2012-02-09 00:00:00",48,Johannes,"Van der Berg",Netherlands,0.99
+379,"2013-08-02 00:00:00",48,Johannes,"Van der Berg",Netherlands,1.98
+390,"2013-09-12 00:00:00",48,Johannes,"Van der Berg",Netherlands,13.86
+64,"2009-10-07 00:00:00",49,Stanisław,Wójcik,Poland,1.98
+75,"2009-11-17 00:00:00",49,Stanisław,Wójcik,Poland,13.86
+130,"2010-07-18 00:00:00",49,Stanisław,Wójcik,Poland,8.91
+259,"2012-02-22 00:00:00",49,Stanisław,Wójcik,Poland,1.98
+282,"2012-05-26 00:00:00",49,Stanisław,Wójcik,Poland,3.96
+304,"2012-08-28 00:00:00",49,Stanisław,Wójcik,Poland,5.94
+356,"2013-04-18 00:00:00",49,Stanisław,Wójcik,Poland,0.99
+41,"2009-06-23 00:00:00",50,Enrique,Muñoz,Spain,0.99
+162,"2010-12-15 00:00:00",50,Enrique,Muñoz,Spain,1.98
+173,"2011-01-25 00:00:00",50,Enrique,Muñoz,Spain,13.86
+228,"2011-09-25 00:00:00",50,Enrique,Muñoz,Spain,8.91
+357,"2013-05-01 00:00:00",50,Enrique,Muñoz,Spain,1.98
+380,"2013-08-03 00:00:00",50,Enrique,Muñoz,Spain,3.96
+402,"2013-11-05 00:00:00",50,Enrique,Muñoz,Spain,5.94
+42,"2009-07-06 00:00:00",51,Joakim,Johansson,Sweden,1.98
+65,"2009-10-08 00:00:00",51,Joakim,Johansson,Sweden,3.96
+87,"2010-01-10 00:00:00",51,Joakim,Johansson,Sweden,6.94
+139,"2010-08-31 00:00:00",51,Joakim,Johansson,Sweden,0.99
+260,"2012-02-22 00:00:00",51,Joakim,Johansson,Sweden,1.98
+271,"2012-04-03 00:00:00",51,Joakim,Johansson,Sweden,13.86
+326,"2012-12-02 00:00:00",51,Joakim,Johansson,Sweden,8.91
+11,"2009-02-06 00:00:00",52,Emma,Jones,"United Kingdom",8.91
+140,"2010-09-13 00:00:00",52,Emma,Jones,"United Kingdom",1.98
+163,"2010-12-16 00:00:00",52,Emma,Jones,"United Kingdom",3.96
+185,"2011-03-20 00:00:00",52,Emma,Jones,"United Kingdom",5.94
+237,"2011-11-08 00:00:00",52,Emma,Jones,"United Kingdom",0.99
+358,"2013-05-01 00:00:00",52,Emma,Jones,"United Kingdom",1.98
+369,"2013-06-11 00:00:00",52,Emma,Jones,"United Kingdom",13.86
+43,"2009-07-06 00:00:00",53,Phil,Hughes,"United Kingdom",1.98
+54,"2009-08-16 00:00:00",53,Phil,Hughes,"United Kingdom",13.86
+109,"2010-04-16 00:00:00",53,Phil,Hughes,"United Kingdom",8.91
+238,"2011-11-21 00:00:00",53,Phil,Hughes,"United Kingdom",1.98
+261,"2012-02-23 00:00:00",53,Phil,Hughes,"United Kingdom",3.96
+283,"2012-05-27 00:00:00",53,Phil,Hughes,"United Kingdom",5.94
+335,"2013-01-15 00:00:00",53,Phil,Hughes,"United Kingdom",0.99
+20,"2009-03-22 00:00:00",54,Steve,Murray,"United Kingdom",0.99
+141,"2010-09-13 00:00:00",54,Steve,Murray,"United Kingdom",1.98
+152,"2010-10-24 00:00:00",54,Steve,Murray,"United Kingdom",13.86
+207,"2011-06-24 00:00:00",54,Steve,Murray,"United Kingdom",8.91
+336,"2013-01-28 00:00:00",54,Steve,Murray,"United Kingdom",1.98
+359,"2013-05-02 00:00:00",54,Steve,Murray,"United Kingdom",3.96
+381,"2013-08-04 00:00:00",54,Steve,Murray,"United Kingdom",5.94
+21,"2009-04-04 00:00:00",55,Mark,Taylor,Australia,1.98
+44,"2009-07-07 00:00:00",55,Mark,Taylor,Australia,3.96
+66,"2009-10-09 00:00:00",55,Mark,Taylor,Australia,5.94
+118,"2010-05-30 00:00:00",55,Mark,Taylor,Australia,0.99
+239,"2011-11-21 00:00:00",55,Mark,Taylor,Australia,1.98
+250,"2012-01-01 00:00:00",55,Mark,Taylor,Australia,13.86
+305,"2012-08-31 00:00:00",55,Mark,Taylor,Australia,8.91
+119,"2010-06-12 00:00:00",56,Diego,Gutiérrez,Argentina,1.98
+142,"2010-09-14 00:00:00",56,Diego,Gutiérrez,Argentina,3.96
+164,"2010-12-17 00:00:00",56,Diego,Gutiérrez,Argentina,5.94
+216,"2011-08-07 00:00:00",56,Diego,Gutiérrez,Argentina,0.99
+337,"2013-01-28 00:00:00",56,Diego,Gutiérrez,Argentina,1.98
+348,"2013-03-10 00:00:00",56,Diego,Gutiérrez,Argentina,13.86
+403,"2013-11-08 00:00:00",56,Diego,Gutiérrez,Argentina,8.91
+22,"2009-04-04 00:00:00",57,Luis,Rojas,Chile,1.98
+33,"2009-05-15 00:00:00",57,Luis,Rojas,Chile,13.86
+88,"2010-01-13 00:00:00",57,Luis,Rojas,Chile,17.91
+217,"2011-08-20 00:00:00",57,Luis,Rojas,Chile,1.98
+240,"2011-11-22 00:00:00",57,Luis,Rojas,Chile,3.96
+262,"2012-02-24 00:00:00",57,Luis,Rojas,Chile,5.94
+314,"2012-10-14 00:00:00",57,Luis,Rojas,Chile,0.99
+120,"2010-06-12 00:00:00",58,Manoj,Pareek,India,1.98
